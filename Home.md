@@ -9,6 +9,7 @@ Payloads connect back to this for the attacker to control.
 Two layers
 
 1) routing level - routes packets between nodes
+
 2) Command and control level - each protocol will be specific to a module
 the file access module defines its own protocol, the hub routing messages does not need to know the file access protocol
 
